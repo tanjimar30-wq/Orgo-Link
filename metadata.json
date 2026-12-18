@@ -1,0 +1,6 @@
+{
+  "name": "ORGO LINK",
+  "description": "Official Android companion app for the ORGO LINK social media platform (link.orgo.com.bd), synchronized in real time with the live website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ORGO LINK</string>
+    <string name="loading_subtitle">আপনার কমিউনিটির সাথে সংযুক্ত হচ্ছে…</string>
+    <string name="offline_title">ইন্টারনেট সংযোগ নেই</string>
+    <string name="offline_desc">অনুগ্রহ করে আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন এবং আবার চেষ্টা করুন।</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+    <string name="reload">রিফ্রেশ</string>
+    <string name="open_in_browser">ব্রাউজারে খুলুন</string>
+    <string name="share_link">লিংক শেয়ার করুন</string>
+    <string name="permission_call_rationale">অডিও বা ভিডিও কল করার জন্য মাইক্রোফোন এবং ক্যামেরার অনুমতি প্রয়োজন।</string>
+    <string name="grant_permission">অনুমতি দিন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="back_exit_hint">বের হতে আবার ব্যাক চাপুন</string>
+    <string name="download_started">ডাউনলোড শুরু হয়েছে</string>
+</resources>
